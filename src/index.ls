@@ -2,7 +2,7 @@ module.exports =
   pkg:
     name: 'bar-list', version: '0.0.1'
     # lite: 不帶 d3 的 base ( 見 @plotdb/chart utils )
-    extend: {name: "@makechart/base", path: "lite/index.html"}
+    extend: {name: "@makechart/base", version: "^0.2.2", path: "lite/index.html"}
     dependencies: [
       {url: "/assets/lib/ldview/main/index.min.js"}
     ]
